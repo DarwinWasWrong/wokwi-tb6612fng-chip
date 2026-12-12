@@ -1,0 +1,30 @@
+{
+  "name": "tb6612fng",
+  "author": "Darwin WasWrong",
+  "pins": [
+    "VM",
+    "VCC",
+    "GND",
+    "AO1",
+    "AO2",
+    "BO2",
+    "BO1",
+    "",
+    "",
+    "PWMB",
+    "BIN2",
+    "BIN1",
+    "STBY",
+    "AIN1",
+    "AIN2",
+    "PWMA"
+  ],
+  "controls": [
+    { "id": "supplyVoltage", "label": "Motor supply VM (V)", "type": "range", "min": 2.5, "max": 13.5, "step": 0.5 },
+    { "id": "voltageDrop", "label": "Bridge voltage drop (V)", "type": "range", "min": 0, "max": 2, "step": 0.1 }
+  ],
+  "display": {
+    "width": 80,
+    "height": 60
+  }
+}

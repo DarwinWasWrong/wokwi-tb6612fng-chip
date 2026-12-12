@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "author": "Darwin WasWrong",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 120, "left": 0, "attrs": {} },
+    { "type": "chip-tb6612fng", "id": "drv1", "top": -76.8, "left": 124.8, "attrs": {} },
+    { "type": "chip-motor", "id": "motorA", "top": -96, "left": -76.8, "attrs": {} },
+    { "type": "chip-motor", "id": "motorB", "top": 0, "left": -76.8, "attrs": {} }
+  ],
+  "connections": [
+    [ "drv1:PWMA", "uno:5", "orange", [] ],
+    [ "drv1:AIN1", "uno:4", "green", [] ],
+    [ "drv1:AIN2", "uno:7", "green", [] ],
+    [ "drv1:PWMB", "uno:6", "orange", [] ],
+    [ "drv1:BIN1", "uno:8", "blue", [] ],
+    [ "drv1:BIN2", "uno:9", "blue", [] ],
+    [ "drv1:STBY", "uno:2", "violet", [] ],
+    [ "drv1:VCC", "uno:5V", "red", [] ],
+    [ "drv1:GND", "uno:GND.1", "black", [] ],
+    [ "drv1:AO1", "motorA:M1", "gray", [] ],
+    [ "drv1:AO2", "motorA:M2", "gray", [] ],
+    [ "drv1:BO1", "motorB:M1", "gray", [] ],
+    [ "drv1:BO2", "motorB:M2", "gray", [] ]
+  ],
+  "dependencies": {
+    "chip-tb6612fng": "github:DarwinWasWrong/wokwi-tb6612fng-chip@1.0.0",
+    "chip-motor": "github:DarwinWasWrong/wokwi-motor-chip@2.2.0"
+  }
+}
