@@ -75,3 +75,8 @@ The breakout board with:
 
 The [example](example) folder has a complete project (`sketch.ino`, `diagram.json`): an Arduino Uno and two motor chips,
 running through forward, reverse, PWM speeds, short brake, stop and standby.
+
+## Credits
+
+Written by Claude (Anthropic's AI model, using Claude Code), working with
+Darwin WasWrong.
